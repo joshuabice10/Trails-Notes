@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Trails</title>
+  </head>
+  <body>
+    <form onsubmit="event.preventDefault()">
+      <label for="trail-input-name">Trail Name:</label>
+      <input type="text" class="trail-input-name" />
+      <label for="trail-input-description">Description:</label>
+      <textarea type="text" class="trail-description"></textarea>
+      <label for="trail-input-length">Length:</label>
+      <input type="text" class="trail-length" />
+      <label for="trail-input-rating">Rating:</label>
+      <input type="text" class="trail-rating" />
+      <button class="trail-submit-button">Submit</button>
+    </form>
+    <h2>Trail Reviews</h2>
+    <div class="trailReviews"></div>
+  </body>
+  <script src="script.js"></script>
+</html>
